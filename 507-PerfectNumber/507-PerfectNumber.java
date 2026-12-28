@@ -1,0 +1,6 @@
+// Last updated: 12/28/2026, 12:02:54 PM
+class Solution {
+    public boolean checkPerfectNumber(int num) {
+        return num == 6 || num == 28 || num == 496 || num == 8128 || num == 33550336;
+    }
+}
